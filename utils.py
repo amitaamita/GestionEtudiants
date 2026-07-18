@@ -60,3 +60,12 @@ def afficher_statistiques():
     print(f"Moyenne générale : {moyenne_gen:.2f}")
     print(f"Meilleure moyenne : {meilleure}")
     print(f"Plus faible moyenne : {plus_faible}")
+
+def rechercher_etudiant():
+    matricule = input("\nEntrez le matricule à rechercher : ")
+    for etu in etudiants:
+        if etu.matricule == matricule:
+            print("Étudiant trouvé :")
+            print(etu)
+            return
+    print("Aucun étudiant trouvé avec ce matricule.")

@@ -11,6 +11,7 @@ def afficher_menu():
     print("5. Quitter")
     # Dans afficher_menu(), ajoutez :
     print("6. Afficher les statistiques")
+    print("7. Rechercher un étudiant")
     print("==============================")
 
 def main():
@@ -33,6 +34,9 @@ def main():
         elif choix == '6':
             from utils import afficher_statistiques
             afficher_statistiques()
+        elif choix == '7':
+            from utils import rechercher_etudiant
+            rechercher_etudiant()
         else:
             print("Choix invalide, réessayez.")
 
