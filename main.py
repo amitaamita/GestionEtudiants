@@ -9,11 +9,14 @@ def afficher_menu():
     print("3. Modifier un étudiant")
     print("4. Supprimer un étudiant")
     print("5. Quitter")
+    # Dans afficher_menu(), ajoutez :
+    print("6. Afficher les statistiques")
     print("==============================")
 
 def main():
     while True:
         afficher_menu()
+        
         choix = input("Votre choix : ")
         
         if choix == '1':
@@ -25,8 +28,11 @@ def main():
         elif choix == '4':
             supprimer_etudiant()
         elif choix == '5':
+
             print("Au revoir !")
-            break
+        elif choix == '6':
+            from utils import afficher_statistiques
+            afficher_statistiques()
         else:
             print("Choix invalide, réessayez.")
 

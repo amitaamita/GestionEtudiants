@@ -20,8 +20,9 @@ def afficher_etudiants():
     print("\n--- Liste des étudiants ---")
     if not etudiants:
         print("Aucun étudiant enregistré.")
-    for etu in etudiants:
-        print(etu)
+    else:
+        for etu in etudiants:
+            print(etu)
 
 def modifier_etudiant():
     matricule = input("\nEntrez le matricule de l'étudiant à modifier : ")
@@ -43,7 +44,7 @@ def supprimer_etudiant():
             return
     print("Étudiant introuvable.")
 
-    def afficher_statistiques():
+def afficher_statistiques():
     print("\n--- Statistiques ---")
     if not etudiants:
         print("Aucune donnée disponible.")
