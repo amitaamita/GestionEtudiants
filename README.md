@@ -1,5 +1,6 @@
+
 🎓 GestionEtudiants - Version Develop
-Application PROFESSIONNELLE de gestion des étudiants développée en Python par TechSolution Sénégal.
+Application de gestion des étudiants développée en Python par TechSolution Sénégal.
 
 Ce projet a été réalisé dans le but de démontrer la maîtrise du développement Python orienté objet (POO) ainsi que l'utilisation d'un workflow Git professionnel (branches, fusion, résolution de conflits, Pull Requests).
 
