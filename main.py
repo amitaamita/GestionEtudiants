@@ -1,3 +1,4 @@
+# Version 1.1 - Mise à jour finale avant la PR
 from utils import ajouter_etudiant, afficher_etudiants, modifier_etudiant, supprimer_etudiant
 
 def afficher_menu():
